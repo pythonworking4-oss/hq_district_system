@@ -1,0 +1,7 @@
+Production deployment notes:
+- Set SECRET_KEY and DEBUG=False in environment.
+- Configure ALLOWED_HOSTS.
+- Use gunicorn + nginx for serving static files.
+- Set up periodic backups for Postgres.
+- Configure SSL/TLS on your load balancer or nginx.
+- Use supervised process manager (systemd or docker-compose) in production.
